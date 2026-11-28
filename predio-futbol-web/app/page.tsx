@@ -682,11 +682,13 @@ export default function Home() {
               target="_blank"
               rel="noreferrer"
             >
-              <span className="contact-icon">
-                <Instagram />
-              </span>
               <span className="contact-label">SEGUINOS EN</span>
-              <strong>Instagram</strong>
+              <span className="contact-card-main">
+                <span className="contact-icon">
+                  <Instagram />
+                </span>
+                <strong>Instagram</strong>
+              </span>
               <span className="contact-arrow">
                 <ArrowUpRight />
               </span>
@@ -697,11 +699,13 @@ export default function Home() {
               target="_blank"
               rel="noreferrer"
             >
-              <span className="contact-icon">
-                <Facebook />
-              </span>
               <span className="contact-label">ENCONTRANOS EN</span>
-              <strong>Facebook</strong>
+              <span className="contact-card-main">
+                <span className="contact-icon">
+                  <Facebook />
+                </span>
+                <strong>Facebook</strong>
+              </span>
               <span className="contact-arrow">
                 <ArrowUpRight />
               </span>
@@ -712,11 +716,13 @@ export default function Home() {
               target="_blank"
               rel="noreferrer"
             >
-              <span className="contact-icon">
-                <MessageCircle />
-              </span>
               <span className="contact-label">CONSULTAS GENERALES</span>
-              <strong>WhatsApp</strong>
+              <span className="contact-card-main">
+                <span className="contact-icon">
+                  <MessageCircle />
+                </span>
+                <strong>WhatsApp</strong>
+              </span>
               <span className="contact-arrow">
                 <ArrowUpRight />
               </span>
